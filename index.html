@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DEWS | Decay Early Warning System</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-grid"></div>
+    <div class="glow-orborb-1"></div>
+    <div class="glow-orb orb-2"></div>
+
+    <nav class="glass-nav">
+        <div class="nav-brand">
+            <i class="fa-solid fa-radar"></i>
+            <span>DEWS <span class="subtext">// Decay Early Warning System</span></span>
+        </div>
+        <div class="nav-actions">
+            <button class="btn btn-outline" id="localistBtn"><i class="fa-solid fa-people-group"></i> Localist Locator</button>
+            <button class="btn btn-outline resilience-btn" id="resilienceBtn"><i class="fa-solid fa-seedling"></i> Log Resilience</button>
+            <button class="btn btn-primary" id="submitTipBtn"><i class="fa-solid fa-triangle-exclamation"></i> Submit Signal</button>
+        </div>
+    </nav>
+
+    <div class="news-ticker-container">
+        <div class="ticker-label">Lodes Lens // LIVE BRIEF</div>
+        <div class="ticker-content">
+            <span>[OSINT] Tech CEO secures $2B Data Defense Contract via Shell PAC</span>
+            <span>&bull;</span>
+            <span>[SUPPLY] 4th independent slaughterhouse fire in Midwest triggers monopoly pricing</span>
+            <span>&bull;</span>
+            <span>[PARALLEL STATE] Dialog Network members spotted at Treasury nomination hearings</span>
+            <span>&bull;</span>
+            <span>[FINANCE] Regional property tax hikes push 200+ local farms into corporate buyouts</span>
+        </div>
+    </div>
+
+    <main class="dashboard">
+        <section class="panel glass-panel index-panel">
+            <h2 class="panel-title">Tug-of-War: Resilience vs Decay</h2>
+            <div class="tug-of-war-container">
+                <div class="tug-labels">
+                    <span class="tug-resilience">Localist Resilience</span>
+                    <span class="tug-decay">Corporate Extraction</span>
+                </div>
+                <div class="tug-bar">
+                    <div class="tug-fill resilience-fill" id="resilienceFill" style="width: 35%;">35%</div>
+                    <div class="tug-fill decay-fill" id="decayFill" style="width: 65%;">65%</div>
+                </div>
+            </div>
+            <div class="index-display" style="padding-top: 1rem;">
+                <div class="index-meta">
+                    <span class="threat-level level-3">Threat Level 3: Infrastructure Sabotage</span>
+                </div>
+            </div>
+            <div class="matrix-breakdown">
+                <h3>Structural Matrices</h3>
+                <div class="progress-bar">
+                    <div class="progress-label"><span>Financial Extraction</span><span>82%</span></div>
+                    <div class="track"><div class="fill" style="width: 82%; background: #ff4757;"></div></div>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-label"><span>Physical Independence</span><span>68%</span></div>
+                    <div class="track"><div class="fill" style="width: 68%; background: #ffa502;"></div></div>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-label"><span>Parallel State Operations</span><span>90%</span></div>
+                    <div class="track"><div class="fill" style="width: 90%; background: #ff4757;"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="panel glass-panel feed-panel">
+            <h2 class="panel-title">Verified Signals Feed</h2>
+            <div class="feed-container" id="signalFeed">
+                <!-- Injected via JS -->
+            </div>
+        </section>
+
+        </section>
+
+        <div class="right-column-wrapper">
+            <section class="panel glass-panel blame-panel">
+                <h2 class="panel-title">Apex Blame Matrix</h2>
+                <p class="panel-desc">Tracing local sabotage to apex entities.</p>
+                <div class="entity-graph" id="blameGraph">
+                    <div class="entity-node node-oligarch">
+                        <i class="fa-solid fa-building-columns"></i>
+                        <span>Affinity Partners</span>
+                    </div>
+                    <div class="connection-line"></div>
+                    <div class="entity-node node-local">
+                        <i class="fa-solid fa-fire"></i>
+                        <span>Ohio Scrap Fires</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="panel glass-panel action-panel">
+                <h2 class="panel-title" style="color: var(--accent-green);">Action Center</h2>
+                <p class="panel-desc">Mobilization Quests based on Threat Level.</p>
+                <div class="quest-list">
+                    <div class="quest-card">
+                        <i class="fa-solid fa-cow"></i>
+                        <div>
+                            <h4>Local Food Web</h4>
+                            <p>Find a local butcher within 50 miles and add them to the Localist Locator.</p>
+                        </div>
+                    </div>
+                    <div class="quest-card">
+                        <i class="fa-solid fa-money-bill"></i>
+                        <div>
+                            <h4>Capital Starvation</h4>
+                            <p>Withdraw $500 from the digital banking system and hold physical cash.</p>
+                        </div>
+                    </div>
+                    <div class="quest-card">
+                        <i class="fa-solid fa-seedling"></i>
+                        <div>
+                            <h4>Physical Independence</h4>
+                            <p>Secure non-GMO heirloom seeds for the upcoming season.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Modal for Submit Tip -->
+    <div class="modal-overlay" id="tipModal">
+        <div class="modal glass-panel">
+            <div class="modal-header">
+                <h2>Submit Early Warning Signal</h2>
+                <button class="close-btn" id="closeTipModal"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <form id="tipForm">
+                <div class="form-group">
+                    <label>Event Type</label>
+                    <select id="eventType">
+                        <option value="infrastructure">Physical Infrastructure Sabotage</option>
+                        <option value="financial">Financial Extraction / Price Gouging</option>
+                        <option value="political">Parallel State / Regulatory Bypass</option>
+                        <option value="cultural">Algorithmic Polarization</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Location (City, State)</label>
+                    <input type="text" placeholder="e.g. Austin, TX" required>
+                </div>
+                <div class="form-group">
+                    <label>Description & Evidence URL</label>
+                    <textarea rows="4" placeholder="Describe the friction and link to public records or photos..." required></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Assigned Blame (Corporate Entity/Politician)</label>
+                    <input type="text" placeholder="e.g. BlackRock, Turning Point PAC, Local Gov">
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Transmit to Matrix</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal for Log Resilience -->
+    <div class="modal-overlay" id="resilienceModal">
+        <div class="modal glass-panel" style="border-color: var(--accent-green);">
+            <div class="modal-header">
+                <h2 style="color: var(--accent-green);">Log Act of Resilience</h2>
+                <button class="close-btn" id="closeResilienceModal"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <form id="resilienceForm">
+                <div class="form-group">
+                    <label>Action Category</label>
+                    <select id="resilienceType">
+                        <option value="food">Local Food Purchase (Farmer/Butcher)</option>
+                        <option value="repair">Independent Repair / Maintenance</option>
+                        <option value="finance">Off-Grid Financial Transaction</option>
+                        <option value="community">Community Organizing</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Description</label>
+                    <textarea rows="3" placeholder="e.g. Bought a quarter-cow from a local independent farmer..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary w-100" style="background: linear-gradient(135deg, var(--accent-green), #20bf6b); box-shadow: 0 4px 15px rgba(46, 213, 115, 0.3);">Register Counter-Measure</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
